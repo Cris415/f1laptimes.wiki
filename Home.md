@@ -32,7 +32,7 @@ This project will be implemented with
 
 - [ ] Compare any two drivers
 - [ ] Include more than one season
-- [ ] compare more than two drivers
+- [ ] Compare more than two drivers
 
 
 
